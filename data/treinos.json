@@ -4028,5 +4028,83 @@
     ],
     "pico_5min": 176,
     "fc_repouso_dia": 0
+  },
+  "21255505259": {
+    "id": "21255505259",
+    "data": "2026-12-06",
+    "nome": "Zwift - Croissant in France",
+    "categoria": "ciclismo",
+    "tipo": "VirtualRide",
+    "sport_type": "VirtualRide",
+    "duracao_min": 31.8,
+    "distancia_km": 16.24,
+    "potencia_avg": 128.2,
+    "potencia_max": 358,
+    "potencia_norm": 135,
+    "fc_avg": 132.9,
+    "fc_max": 165.0,
+    "elevacao": 85.0,
+    "velocidade_avg": 30.7,
+    "velocidade_max": 45.5,
+    "calorias": 0,
+    "cadence_avg": 86.0,
+    "kilojoules": 244.3,
+    "source": "strava",
+    "laps": [
+      {
+        "idx": 1,
+        "nome": "Lap 0",
+        "dur_seg": 1906,
+        "dur_min": 31.8,
+        "dist_km": 16.24,
+        "vel_avg": 30.7,
+        "pot_avg": 128,
+        "pot_max": 0,
+        "fc_avg": 132,
+        "fc_max": 165,
+        "zona": "Z2"
+      }
+    ],
+    "pico_5min": 156,
+    "fc_repouso_dia": 0
+  },
+  "21255584927": {
+    "id": "21255584927",
+    "data": "2026-12-06",
+    "nome": "Zwift - Classique in London",
+    "categoria": "ciclismo",
+    "tipo": "VirtualRide",
+    "sport_type": "VirtualRide",
+    "duracao_min": 12.8,
+    "distancia_km": 6.29,
+    "potencia_avg": 120.7,
+    "potencia_max": 235,
+    "potencia_norm": 125,
+    "fc_avg": 134.3,
+    "fc_max": 146.0,
+    "elevacao": 29.0,
+    "velocidade_avg": 29.5,
+    "velocidade_max": 38.7,
+    "calorias": 0,
+    "cadence_avg": 87.5,
+    "kilojoules": 92.6,
+    "source": "strava",
+    "laps": [
+      {
+        "idx": 1,
+        "nome": "Lap 0",
+        "dur_seg": 767,
+        "dur_min": 12.8,
+        "dist_km": 6.29,
+        "vel_avg": 29.5,
+        "pot_avg": 120,
+        "pot_max": 0,
+        "fc_avg": 134,
+        "fc_max": 146,
+        "zona": "Z2"
+      }
+    ],
+    "pico_5min": 136,
+    "fc_repouso_dia": 0
   }
 }
