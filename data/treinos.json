@@ -6108,5 +6108,44 @@
     ],
     "pico_5min": 158,
     "fc_repouso_dia": 0
+  },
+  "21383541107": {
+    "id": "21383541107",
+    "data": "2026-12-17",
+    "nome": "Zwift - Three Village Loop in Makuri Islands",
+    "categoria": "ciclismo",
+    "tipo": "VirtualRide",
+    "sport_type": "VirtualRide",
+    "duracao_min": 25.6,
+    "distancia_km": 10.88,
+    "potencia_avg": 105.6,
+    "potencia_max": 276,
+    "potencia_norm": 115,
+    "fc_avg": 127.0,
+    "fc_max": 147.0,
+    "elevacao": 92.0,
+    "velocidade_avg": 25.8,
+    "velocidade_max": 46.4,
+    "calorias": 0,
+    "cadence_avg": 80.6,
+    "kilojoules": 160.2,
+    "source": "strava",
+    "laps": [
+      {
+        "idx": 1,
+        "nome": "Lap 0",
+        "dur_seg": 1538,
+        "dur_min": 25.6,
+        "dist_km": 10.88,
+        "vel_avg": 25.7,
+        "pot_avg": 105,
+        "pot_max": 0,
+        "fc_avg": 127,
+        "fc_max": 147,
+        "zona": "Z1"
+      }
+    ],
+    "pico_5min": 145,
+    "fc_repouso_dia": 0
   }
 }
