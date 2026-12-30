@@ -1,23 +1,23 @@
 {
-  "gerado_em": "2026-12-30T07:25:10.294304",
+  "gerado_em": "2026-12-30T16:47:01.096559",
   "power_curve": {
     "picos": {
-      "5s": 905,
-      "15s": 905,
-      "30s": 905,
+      "5s": 825,
+      "15s": 825,
+      "30s": 825,
       "60s": 215,
       "180s": 199,
       "300s": 199,
-      "600s": 189,
-      "1200s": 159,
-      "3600s": 159
+      "600s": 179,
+      "1200s": 156,
+      "3600s": 156
     },
     "ftp_atual": 210,
-    "ftp_estimado": 151,
-    "diferenca": -59,
+    "ftp_estimado": 148,
+    "diferenca": -62,
     "sugere_teste": false,
     "percentual_acima": 0,
-    "wkg_estimado": 2.0
+    "wkg_estimado": 1.96
   },
   "tss_balance": null,
   "forecast": {
@@ -222,10 +222,6 @@
     "rua_pct": 0
   },
   "decoupling": {
-    "20803407517": {
-      "decoupling_pct": 6.1,
-      "qualidade": "bom"
-    },
     "21028462670": {
       "decoupling_pct": 3.2,
       "qualidade": "excelente"
@@ -263,9 +259,9 @@
     "recomendado": false,
     "urgencia": "nenhuma",
     "ftp_atual": 210,
-    "ftp_estimado": 151,
-    "diferenca": -59,
-    "pct_diferenca": -28.1,
+    "ftp_estimado": 148,
+    "diferenca": -62,
+    "pct_diferenca": -29.5,
     "melhor_data": "2026-12-31",
     "dias_ate_teste": 1,
     "melhor_tsb": 8.3,
