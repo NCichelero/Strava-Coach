@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-30T21:03:10.692920",
+  "gerado_em": "2026-12-31T01:59:47.548994",
   "power_curve": {
     "picos": {
       "5s": 825,
@@ -23,12 +23,6 @@
   "forecast": {
     "forecast": [
       {
-        "data": "2026-12-31",
-        "ctl": 8.3,
-        "atl": 0.0,
-        "tsb": 8.3
-      },
-      {
         "data": "2027-01-01",
         "ctl": 10.2,
         "atl": 12.9,
@@ -44,7 +38,7 @@
         "data": "2027-01-03",
         "ctl": 16.2,
         "atl": 45.2,
-        "tsb": -29.0
+        "tsb": -28.9
       },
       {
         "data": "2027-01-04",
@@ -156,7 +150,7 @@
       },
       {
         "data": "2027-01-22",
-        "ctl": 34.5,
+        "ctl": 34.6,
         "atl": 63.2,
         "tsb": -28.6
       },
@@ -189,13 +183,19 @@
         "ctl": 40.0,
         "atl": 70.4,
         "tsb": -30.3
+      },
+      {
+        "data": "2027-01-28",
+        "ctl": 39.1,
+        "atl": 60.3,
+        "tsb": -21.2
       }
     ],
     "melhor_tsb": {
-      "data": "2026-12-31",
-      "ctl": 8.3,
-      "atl": 0.0,
-      "tsb": 8.3
+      "data": "2027-01-01",
+      "ctl": 10.2,
+      "atl": 12.9,
+      "tsb": -2.6
     },
     "maior_ctl": {
       "data": "2027-01-27",
@@ -262,9 +262,9 @@
     "ftp_estimado": 148,
     "diferenca": -62,
     "pct_diferenca": -29.5,
-    "melhor_data": "2026-12-31",
-    "dias_ate_teste": 1,
-    "melhor_tsb": 8.3,
+    "melhor_data": null,
+    "dias_ate_teste": 0,
+    "melhor_tsb": -999,
     "protocolo": "Ramp Test",
     "status": "ok"
   },
